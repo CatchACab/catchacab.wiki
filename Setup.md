@@ -21,6 +21,6 @@ important: <name>.bin, <name>.pb, <name>.mapping => <name>.xml
   * object_detection_demo_ssd_async.exe -i cam -m  C:\Users\gustl\Downloads\ssd_mobilenet_v2_coco_2018_03_29.tar\ssd_mobilenet_v2_coco_2018_03_29\ssd_mobilenet_v2_coco_2018_03_29\frozen_inference_graph.xml
 
 ## CNN-HowManyFingers (https://github.com/jgv7/CNN-HowManyFingers)
-1. download zip + model_6cat.h5 (link in readme)
-2. extract and create folders data/NONE
-3. line 47:  change x0, y0, width = 200, 220, 300   to   x0, y0, width = 200,180,300
+* download zip + model_6cat.h5 (link in readme)
+* extract and create folders data/NONE
+* run (py/python3/python is fine): py application.py <Location where new images from wireframe generator are stored, i.e. C:\\Users\gustl\Documents\Intel\OpenVINO\inference_engine_samples_2017\intel64\Release\images\>
