@@ -20,7 +20,7 @@ important: <name>.bin, <name>.pb, <name>.mapping => <name>.xml
   * C:\Intel\computer_vision_sdk_2018.4.420\bin\setupvars.bat
   * object_detection_demo_ssd_async.exe -i cam -m  C:\Users\gustl\Downloads\ssd_mobilenet_v2_coco_2018_03_29.tar\ssd_mobilenet_v2_coco_2018_03_29\ssd_mobilenet_v2_coco_2018_03_29\frozen_inference_graph.xml
 
-##interactive_face_detection_demo
+## interactive_face_detection_demo
 * ./interactive_face_detection_demo.exe -m C:/intel/computer_vision_sdk_2018.4.420/deployment_tools/intel_models/face-detection-retail-0004/FP32/face-detection-retail-0004.xml -m_ag C:/intel/computer_vision_sdk_2018.4.420/deployment_tools/intel_models/age-gender-recognition-retail-0013/FP32/age-gender-recognition-retail-0013.xml -m_em C:/intel/computer_vision_sdk_2018.4.420/deployment_tools/intel_models/emotions-recognition-retail-0003/FP32/emotions-recognition-retail-0003.xml -m_hp C:/intel/computer_vision_sdk_2018.4.420/deployment_tools/intel_models/head-pose-estimation-adas-0001/FP32/head-pose-estimation-adas-0001.xml -i cam
 
 ## CNN-HowManyFingers (https://github.com/jgv7/CNN-HowManyFingers)
